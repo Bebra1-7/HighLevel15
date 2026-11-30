@@ -1,0 +1,20 @@
+[
+  {
+    "Title": "Пикник на обочине",
+    "Author": "Аркадий и Борис Стругацкие",
+    "Year": 1972,
+    "IsAvailable": true
+  },
+  {
+    "Title": "Солярис",
+    "Author": "Станислав Лем",
+    "Year": 1961,
+    "IsAvailable": false
+  },
+  {
+    "Title": "Дюна",
+    "Author": "Фрэнк Герберт",
+    "Year": 1965,
+    "IsAvailable": true
+  }
+]
